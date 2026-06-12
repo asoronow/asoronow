@@ -19,14 +19,14 @@
 
 ### 🛠️ &nbsp; `whoami`
 
-I'm a full-stack engineer and fractional CTO. I like building the whole thing,
+I'm a full-stack engineer and entrepreneur. I like building the whole thing,
 from the firmware up to the part your users tap, and then automating everything
 in between so it keeps running without me babysitting it. No vendor handoffs, no
 glue left dangling. If I'm doing a task twice, I'd rather teach a machine to do
 it the third time.
 
 ```text
-role     →  Full-stack engineer · Fractional CTO
+role     →  Full-stack engineer · CTO
 building →  SLS 3D printers @ Almanac Engineering (firmware → motion → product)
 range    →  embedded C++ · realtime graphics · web product · applied ML
 automate →  CI/CD, hardware test rigs, data pipelines, the repetitive stuff

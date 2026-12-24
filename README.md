@@ -19,4 +19,4 @@ I'm Alec Soronow, an IT and software development lead. I run IT, build software 
 - **[At Dawn Campaigns](https://www.atdawncampaigns.com/)**: a campaign firm's website and careers system
 - **[Stop Killing Games](https://www.stopkillinggames.com/en)**: the landing page for a movement to keep games playable
 - **[Bell Jar](https://github.com/asoronow/belljar)**: an open-source tool that speeds up brain tissue analysis for neuroscientists, published in *eNeuro*
-- **[Almanac Engineering](https://www.almanacengineering.com/)**: controls software and security for a 3D printing production center, as co-founder
+- **[Almanac Engineering](https://www.almanacengineering.com/)**: controls software and security for a 3D printing production center, as co-founder and COO
